@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1><span class="logo">STM</span> Smart Student Task Manager</h1>
+
+  <div class="stats">
+    <span id="pending">0 pending</span>
+    <span id="done">0 done</span>
+  </div>
+
+  <div class="form">
+    <input type="text" id="taskName" placeholder="Task name">
+    <input type="date" id="deadline">
+
+    <select id="priority">
+      <option value="High">High</option>
+      <option value="Medium" selected>Medium</option>
+      <option value="Low">Low</option>
+    </select>
+
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="search" placeholder="Search task...">
+    <button onclick="searchTask()">Search</button>
+  </div>
+
+  <div class="sort">
+    <button onclick="sortBy('added')">Added</button>
+    <button onclick="sortBy('priority')">Priority</button>
+    <button onclick="sortBy('deadline')">Deadline</button>
+  </div>
+
+  <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
